@@ -2,6 +2,8 @@ module github.com/crazmoe/go-xcep
 
 go 1.26.0
 
+toolchain go1.26.12
+
 require (
 	github.com/jcmturner/goidentity/v6 v6.0.1
 	github.com/jcmturner/gokrb5/v8 v8.4.4
